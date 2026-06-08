@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أثاثي Media — نظام النمو للأثاث والديكور</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="asasi.css">
+  <!-- Calendly popup widget -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+</head>
+<body>
+
+<!-- ═══ NAV ══════════════════════════════════ -->
+<nav id="nav">
+  <div class="nav-logo">أثاثي <span>Media</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">من نحن</a></li>
+    <li><a href="#system">النظام</a></li>
+    <li><a href="#services">الخدمات</a></li>
+    <li><a href="#results">النتائج</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#" onclick="openCal(event)" class="btn btn-sm btn-primary">احجز مكالمة</a>
+  <button class="nav-hamburger" id="nav-hamburger" aria-expanded="false" aria-label="القائمة">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <ul>
+    <li><a href="#about">من نحن</a></li>
+    <li><a href="#system">النظام</a></li>
+    <li><a href="#services">الخدمات</a></li>
+    <li><a href="#results">النتائج</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#" onclick="openCal(event)" class="btn btn-primary">احجز مكالمة</a>
+</div>
+
+<!-- ═══ HERO ══════════════════════════════════ -->
+<section class="hero" id="home">
+  <canvas id="hero-canvas"></canvas>
+
+  <div class="hero-content" data-reveal>
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      وكالة تسويق متخصصة في الأثاث والديكور
+    </div>
+    <h1>نبني الأساس الذي<br><span class="text-beige">ينمو عليه عملك.</span></h1>
+    <p>نساعد الشركات على تحويل التسويق من حملات متفرقة إلى نظام نمو متكامل<br>يولد العملاء والمبيعات بشكل مستمر.</p>
+    <div class="hero-ctas">
+      <a href="#" onclick="openCal(event)" class="btn btn-primary">احجز مكالمة استراتيجية</a>
+      <a href="#system" class="btn btn-ghost">شاهد كيف نعمل</a>
+    </div>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stat-item">
+      <span class="stat-num">+200</span>
+      <span class="stat-label">مشروع</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">12</span>
+      <span class="stat-label">قطاع مختلف</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">4</span>
+      <span class="stat-label">دول عربية</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ════════════════════════════════ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-text" data-reveal>
+        <span class="section-tag">من نحن</span>
+        <h2 class="section-h2">نحن لا ندير التسويق.<br>نحن نبني<br>نظام النمو.</h2>
+        <p class="section-p">في أثاثي Media نؤمن أن الإعلان وحده لا يصنع شركة ناجحة. نقوم ببناء منظومة كاملة تشمل كل ما تحتاجه لتحقيق النمو المستدام.</p>
+      </div>
+
+      <div class="about-items" data-reveal="delay1">
+        <div class="about-item">
+          <div class="about-icon">01</div>
+          <h3>الاستراتيجية</h3>
+          <p>بحث عميق وتخطيط محكم</p>
+        </div>
+        <div class="about-item">
+          <div class="about-icon">02</div>
+          <h3>المحتوى</h3>
+          <p>محتوى يصنع الطلب</p>
+        </div>
+        <div class="about-item">
+          <div class="about-icon">03</div>
+          <h3>الإعلانات</h3>
+          <p>Google + Meta + TikTok</p>
+        </div>
+        <div class="about-item">
+          <div class="about-icon">04</div>
+          <h3>الأتمتة</h3>
+          <p>متابعة تلقائية ذكية</p>
+        </div>
+        <div class="about-item">
+          <div class="about-icon">05</div>
+          <h3>إدارة العملاء</h3>
+          <p>CRM متكامل وفعّال</p>
+        </div>
+        <div class="about-item">
+          <div class="about-icon">06</div>
+          <h3>التحليلات</h3>
+          <p>بيانات لاتخاذ قرارات</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY / FOUNDATION ══════════════════════ -->
+<section class="why" id="why">
+  <div class="container">
+
+    <div class="why-header" data-reveal>
+      <span class="section-tag">لماذا أثاثي</span>
+      <h2 class="section-h2 text-offwhite">الأساس أولاً،<br>دائماً.</h2>
+    </div>
+
+    <div class="foundation-stage" data-reveal="delay1">
+      <!-- Rotating hexagon SVG -->
+      <svg class="foundation-svg" viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1f6b4e"/>
+            <stop offset="100%" stop-color="#0B3D2E"/>
+          </linearGradient>
+          <radialGradient id="hglow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#D8C3A5" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#D8C3A5" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="180" cy="180" rx="175" ry="175" fill="url(#hglow)"/>
+        <polygon points="180,22 314,102 314,258 180,338 46,258 46,102"
+          fill="url(#hg)" stroke="rgba(216,195,165,0.32)" stroke-width="1.5"/>
+        <polygon points="180,68 272,122 272,238 180,292 88,238 88,122"
+          fill="none" stroke="rgba(216,195,165,0.1)" stroke-width="1"/>
+        <polygon points="180,110 244,145 244,215 180,250 116,215 116,145"
+          fill="none" stroke="rgba(216,195,165,0.06)" stroke-width="1"/>
+        <circle cx="180" cy="180" r="10" fill="rgba(216,195,165,0.45)"/>
+      </svg>
+
+      <!-- Static center text (doesn't rotate) -->
+      <div class="foundation-inner">
+        <span>FOUNDATION</span>
+        <span>FIRST</span>
+      </div>
+
+      <!-- Floating labels -->
+      <div class="f-labels">
+        <span class="fl fl-top">Strategy</span>
+        <span class="fl fl-tr">Content</span>
+        <span class="fl fl-br">Ads</span>
+        <span class="fl fl-bot">CRM</span>
+        <span class="fl fl-bl">Automation</span>
+        <span class="fl fl-tl">Analytics</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ SYSTEM ════════════════════════════════ -->
+<section class="system" id="system">
+  <div class="container">
+
+    <div class="system-header" data-reveal>
+      <span class="section-tag">النظام المتكامل</span>
+      <h2 class="section-h2">من أول ظهور العميل<br>حتى إتمام البيع.</h2>
+      <p class="section-p">مثل دورة حياة متكاملة — كل خطوة تبني على التي قبلها.</p>
+    </div>
+
+    <div class="system-steps">
+      <div class="system-step" data-reveal>
+        <div class="step-num">01</div>
+        <div class="step-body">
+          <h3>بحث واستراتيجية</h3>
+          <p>تحليل السوق وتحديد الجمهور المستهدف</p>
+        </div>
+      </div>
+      <div class="system-step" data-reveal="delay1">
+        <div class="step-num">02</div>
+        <div class="step-body">
+          <h3>بناء العرض</h3>
+          <p>صياغة عرض قيمة لا يمكن رفضه</p>
+        </div>
+      </div>
+      <div class="system-step" data-reveal="delay2">
+        <div class="step-num">03</div>
+        <div class="step-body">
+          <h3>إنتاج المحتوى</h3>
+          <p>فيديوهات ومحتوى يعكس روح العلامة</p>
+        </div>
+      </div>
+      <div class="system-step" data-reveal="delay3">
+        <div class="step-num">04</div>
+        <div class="step-body">
+          <h3>الإعلانات المدفوعة</h3>
+          <p>حملات ممنهجة على جميع المنصات</p>
+        </div>
+      </div>
+      <div class="system-step" data-reveal>
+        <div class="step-num">05</div>
+        <div class="step-body">
+          <h3>CRM</h3>
+          <p>تنظيم العملاء المحتملين وتصنيفهم</p>
+        </div>
+      </div>
+      <div class="system-step" data-reveal="delay1">
+        <div class="step-num">06</div>
+        <div class="step-body">
+          <h3>أتمتة المتابعة</h3>
+          <p>تسلسل رسائل تلقائي لكل مرحلة</p>
+        </div>
+      </div>
+      <div class="system-step" data-reveal="delay2">
+        <div class="step-num">07</div>
+        <div class="step-body">
+          <h3>تحويل العملاء</h3>
+          <p>دعم فريق المبيعات بأدوات وسكريبت</p>
+        </div>
+      </div>
+      <div class="system-step" data-reveal="delay3">
+        <div class="step-num">08</div>
+        <div class="step-body">
+          <h3>التوسع والنمو</h3>
+          <p>تحليل البيانات وتحسين النظام باستمرار</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ SERVICES ══════════════════════════════ -->
+<section class="services" id="services">
+  <div class="container">
+
+    <div class="services-header" data-reveal>
+      <span class="section-tag">الخدمات</span>
+      <h2 class="section-h2 text-offwhite">منظومة خدمات<br>متكاملة.</h2>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card featured" data-reveal>
+        <div>
+          <div class="service-num">01</div>
+          <h3>Growth Systems</h3>
+        </div>
+        <p>نبني أنظمة نمو كاملة تعمل على مدار الساعة لتوليد العملاء وزيادة المبيعات — بشكل مستمر وقابل للقياس.</p>
+      </div>
+
+      <div class="service-card" data-reveal>
+        <div>
+          <div class="service-num">02</div>
+          <h3>Paid Media</h3>
+          <p>Google + Meta + TikTok</p>
+        </div>
+        <div class="service-arrow">←</div>
+      </div>
+
+      <div class="service-card" data-reveal="delay1">
+        <div>
+          <div class="service-num">03</div>
+          <h3>Content Engine</h3>
+          <p>محتوى يصنع الطلب.</p>
+        </div>
+        <div class="service-arrow">←</div>
+      </div>
+
+      <div class="service-card" data-reveal>
+        <div>
+          <div class="service-num">04</div>
+          <h3>CRM & Automation</h3>
+          <p>متابعة تلقائية للعملاء.</p>
+        </div>
+        <div class="service-arrow">←</div>
+      </div>
+
+      <div class="service-card" data-reveal="delay1">
+        <div>
+          <div class="service-num">05</div>
+          <h3>Analytics</h3>
+          <p>تقارير ولوحات تحكم لحظية.</p>
+        </div>
+        <div class="service-arrow">←</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ RESULTS ═══════════════════════════════ -->
+<section class="results" id="results">
+  <div class="container">
+
+    <div class="results-header" data-reveal>
+      <span class="section-tag">النتائج</span>
+      <h2 class="section-h2 text-offwhite">أرقام تتحدث<br>عن نفسها.</h2>
+    </div>
+
+    <div class="results-stats">
+      <div class="result-stat" data-reveal>
+        <span class="result-num" data-count="25" data-prefix="+" data-unit="M SAR">+0M SAR</span>
+        <div class="result-label">مبيعات تم توليدها</div>
+      </div>
+      <div class="result-stat" data-reveal="delay1">
+        <span class="result-num" data-count="50" data-prefix="+" data-unit="K">+0K</span>
+        <div class="result-label">Lead تم توليده</div>
+      </div>
+      <div class="result-stat" data-reveal="delay2">
+        <span class="result-num" data-count="300" data-suffix="%">0%</span>
+        <div class="result-label">متوسط النمو</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ WORK ══════════════════════════════════ -->
+<section class="work" id="work">
+  <div class="container">
+
+    <div class="work-header" data-reveal>
+      <span class="section-tag">أعمال مختارة</span>
+      <h2 class="section-h2">قصص نجاح<br>حقيقية.</h2>
+    </div>
+
+    <!-- Featured case study 01 -->
+    <article class="case-study" data-reveal>
+      <div class="case-media">
+        <span class="work-num">01</span>
+        <span class="zoom-hint">⌖ اضغط للتكبير</span>
+        <img src="assets/case-study-meta-ads.jpeg" class="zoomable" alt="لوحة تحكم حملات Meta Ads — قصة نجاح في نيش الأثاث">
+        <div class="case-metrics">
+          <div class="case-metric">
+            <strong>4,253</strong>
+            <span>Leads</span>
+          </div>
+          <div class="case-metric">
+            <strong>$3.80</strong>
+            <span>تكلفة الـ Lead</span>
+          </div>
+          <div class="case-metric">
+            <strong>1.5M+</strong>
+            <span>Impressions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-text">
+        <span class="case-tag">Paid Ads System · نيش الأثاث</span>
+        <h3>قصة نجاح في نيش الأثاث</h3>
+
+        <p>العميل كان شغال مع شركة تسويق تسوي له كل شيء: SEO، محتوى عضوي، تصاميم، مواقع، تصوير، فيديوهات، ومنشورات. بس رغم كل هذا، المشكلة الأساسية كانت موجودة — <strong>ما كان يوصل للناس الصح.</strong></p>
+
+        <ul class="case-points">
+          <li>كان فيه ظهور، لكن بدون Buyer Intent واضح.</li>
+          <li>كان فيه تفاعل، لكن أغلبه من ناس تسأل عن السعر وتختفي.</li>
+          <li>وكان فيه شغل كثير، لكن بدون Pipeline حقيقي من عملاء مؤهلين للشراء.</li>
+        </ul>
+
+        <p>لما بدأنا، غيرنا اللعبة بالكامل. بدل ما نشتغل على ألف خدمة، ركزنا على هدف واحد: <strong>نوصل إعلان المعرض للأشخاص اللي فعلًا يدورون على أثاث وجاهزين يدخلون مرحلة الشراء.</strong></p>
+
+        <p>بنينا Paid Ads System مبني على Buyer Intent، Audience Segmentation، Creative Testing، Retargeting، Lookalike Audiences، CPL Optimization، وLead Quality.</p>
+
+        <p>بفضل ربي، الحملة بدأت تجيب آلاف العملاء المحتملين، بتكلفة Lead قوية، ووصول واسع لجمهور مهتم فعلًا بمنتجات مثل الكنب، غرف النوم، غرف الطعام، المراتب، والديكور.</p>
+
+        <div class="case-quote">
+          <p>نحن ما نجيب تفاعل. نحن نجيب فرص بيع.<br>ما نبيع "إعلانات" — نبني لمعارض الأثاث نظام نمو يجيب العميل الصح، في الوقت الصح، للمنتج الصح.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Featured case study 02 (reversed) -->
+    <article class="case-study reverse" data-reveal>
+      <div class="case-media">
+        <span class="work-num">02</span>
+        <span class="zoom-hint">⌖ اضغط للتكبير</span>
+        <img src="assets/case-study-meta-ads-2.jpeg" class="zoomable" alt="لوحة تحكم حملات Meta Ads — من الإعلانات اليدوية إلى نظام متكامل">
+        <div class="case-metrics">
+          <div class="case-metric">
+            <strong>2,290</strong>
+            <span>Leads</span>
+          </div>
+          <div class="case-metric">
+            <strong>$3.58</strong>
+            <span>متوسط تكلفة الـ Lead</span>
+          </div>
+          <div class="case-metric">
+            <strong>980K+</strong>
+            <span>Impressions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-text">
+        <span class="case-tag">Paid Ads System · معارض الأثاث</span>
+        <h3>كان يشغّل الإعلانات يدويًا… لكن السوق ما كان يرد بالشكل الصح</h3>
+
+        <p>قبل ما نبدأ، العميل كان يدير إعلانات معرض الأثاث بنفسه. يرفع بوست، يحط ميزانية، يختار جمهور واسع، وينتظر الرسائل. بس المشكلة كانت واضحة:</p>
+
+        <ul class="case-points">
+          <li>الليدز كثيرة أحيانًا، لكن الجودة ضعيفة.</li>
+          <li>ناس تسأل عن السعر وتختفي، وجمهور مو مفروز.</li>
+          <li>وما فيه نظام يعرف مين جاهز يشتري ومين مجرد يتفرج.</li>
+        </ul>
+
+        <p>لما دخلنا، غيرنا طريقة اللعب بالكامل. بدل الإعلانات اليدوية، بنينا <strong>Paid Ads System مخصص للأثاث</strong>، يقسم الجمهور حسب نية الشراء: كنب، غرف نوم، غرف طعام، مراتب، ديكور، وتأثيث كامل.</p>
+
+        <p>اشتغلنا على Creative Testing، Retargeting، Lookalike Audiences، WhatsApp Funnel، CPL Optimization، وLead Quality عشان نوصل الإعلان للناس اللي فعلًا تدور على أثاث وجاهزة تاخذ خطوة.</p>
+
+        <p>النتيجة بفضل ربي: تدفق أقوى من العملاء المحتملين، تكلفة Lead ضمن نطاق ممتاز، ومحادثات أكثر جدية لفريق المبيعات.</p>
+
+        <div class="case-quote">
+          <p>نحن ما نضغط Boost Post وننتظر الحظ.<br>نحن نبني نظام يجيب العميل الصح، للمنتج الصح، في الوقت الصح.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Featured case study 03 -->
+    <article class="case-study" data-reveal>
+      <div class="case-media">
+        <span class="work-num">03</span>
+        <span class="zoom-hint">⌖ اضغط للتكبير</span>
+        <img src="assets/case-study-meta-ads-3.jpeg" class="zoomable" alt="لوحة تحكم إعلانات Meta — من طلبات متقطعة إلى تدفق مبيعات">
+        <div class="case-metrics">
+          <div class="case-metric">
+            <strong>2,343</strong>
+            <span>Leads</span>
+          </div>
+          <div class="case-metric">
+            <strong>$2.69</strong>
+            <span>متوسط تكلفة الـ Lead</span>
+          </div>
+          <div class="case-metric">
+            <strong>1M+</strong>
+            <span>Impressions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-text">
+        <span class="case-tag">Demand System · معرض أثاث</span>
+        <h3>من طلبات متقطعة… إلى تدفق مبيعات فتح لنا فرع جديد</h3>
+
+        <p>كان عنده معرض أثاث قوي، منتجاته مرتبة، والأسعار منافسة… لكن المشكلة إن الإعلانات كانت تتعامل مع كل العملاء كأنهم نفس الشخص.</p>
+
+        <ul class="case-points">
+          <li>اللي يدور كنب يشوف نفس الرسالة.</li>
+          <li>واللي يدور مرتبة يشوف نفس الإعلان.</li>
+          <li>واللي يجهز غرفة نوم كاملة يدخل بنفس المسار.</li>
+        </ul>
+
+        <p>فكانت النتيجة: اهتمام موجود، لكن بدون وضوح كافي في نية الشراء. هنا غيرنا اللعبة — <strong>قسمنا الحملات حسب المنتج والنية:</strong> Hotel Vibe، Sofa Offers، Premium Mattresses، Dining Sets، Bedroom Sets، WhatsApp Leads، وShowroom Retargeting.</p>
+
+        <p>كل إعلان صار يخاطب عميل مختلف، برسالة مختلفة، وزاوية بيع مختلفة. بدل ما نبيع "أثاث" بشكل عام، صرنا نبيع اللحظة اللي العميل يدور عليها: راحة، فخامة، بيت مرتب، وغرفة جاهزة تعيش فيها.</p>
+
+        <p>بفضل رب العالمين، النتائج تحولت إلى أكثر من ألفين عميل محتمل، أكثر من مليون ظهور، وتكلفة Lead في نطاق ممتاز مقارنة بقيمة صفقة الأثاث. والأجمل؟ هذا التدفق ما وقف عند أرقام داخل Ads Manager — العميل قدر يوسع، يرتب الطلب، ويبدأ خطوة أكبر… <strong>فتح فرع جديد.</strong></p>
+
+        <div class="case-quote">
+          <p>نحن ما نعمل إعلانات عشوائية.<br>نحن نبني Demand System يخلي معرض الأثاث يوصل للعميل الصح، بالمنتج الصح، في الوقت الصح.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Featured case study 04 (reversed) -->
+    <article class="case-study reverse" data-reveal>
+      <div class="case-media">
+        <span class="work-num">04</span>
+        <span class="zoom-hint">⌖ اضغط للتكبير</span>
+        <img src="assets/case-study-meta-ads-4.jpeg" class="zoomable" alt="لوحة Ad Sets في Meta — أكثر من 4,000 عميل محتمل لمعرض أثاث">
+        <div class="case-metrics">
+          <div class="case-metric">
+            <strong>4,200+</strong>
+            <span>Leads / شهر</span>
+          </div>
+          <div class="case-metric">
+            <strong>$2.27</strong>
+            <span>متوسط تكلفة الـ Lead</span>
+          </div>
+          <div class="case-metric">
+            <strong>1.2M+</strong>
+            <span>Impressions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-text">
+        <span class="case-tag">Lead Generation System · معرض أثاث</span>
+        <h3>من ميزانية محسوبة… إلى أكثر من 4,000 عميل محتمل لمعرض أثاث</h3>
+
+        <p>في هذي الحملة، ما كان الهدف إننا نجيب تفاعل أو مشاهدات بس. الهدف كان أوضح من كذا: <strong>نبني نظام Lead Generation</strong> يجيب ناس مهتمة فعلًا بمنتجات البيت — ديكور، كنب، غرف طعام، مراتب، منتجات جديدة، واستشارات واتساب.</p>
+
+        <p>قسمنا الحملة على أكثر من زاوية شراء، بدل ما نخاطب كل الناس بنفس الإعلان: Home Decor، Sectionals، Dining Room Sets، Mattresses، WhatsApp Consultation، Website Leads، New Arrivals، Remarketing، وLookalike High Intent.</p>
+
+        <p>والنتيجة بفضل الله كانت قوية جدًا: أكثر من 4,200 عميل محتمل خلال شهر واحد، أكثر من 1.2 مليون ظهور، ووصول لأكثر من 770 ألف شخص، بمتوسط Cost Per Lead قريب من <strong>2.27$ فقط</strong> — وتحرّك بين 2.05$ و 2.42$ في أغلب الحملات.</p>
+
+        <div class="case-angles">
+          <span class="case-angles-title">أفضل الزوايا من حيث تكلفة الـ Lead</span>
+          <div class="angle-row"><span>New Arrivals</span><strong>$2.05</strong></div>
+          <div class="angle-row"><span>Mattresses</span><strong>$2.09</strong></div>
+          <div class="angle-row"><span>Lookalike High Intent</span><strong>$2.16</strong></div>
+          <div class="angle-row"><span>Dining Room Sets</span><strong>$2.18</strong></div>
+          <div class="angle-row"><span>Home Decor</span><strong>$2.24</strong></div>
+        </div>
+
+        <p>من ناحية إعلانية الأرقام كانت قوية جدًا: إجمالي الإنفاق قريب من 9.4K$ مقابل أكثر من 4,200 Lead. وفي نيش الأثاث، يكفي أن يتحول جزء بسيط من هذه الليدز إلى صفقات حتى يصير العائد ممتاز — لأن قيمة صفقة الأثاث الواحدة غالبًا أعلى بكثير من تكلفة الحصول على العميل.</p>
+
+        <div class="case-quote">
+          <p>نحن ما نبيع إعلانات.<br>نحن نبني لمعارض الأثاث نظام طلب قابل للقياس، يحوّل الميزانية من مصروف إلى قناة نمو حقيقية.</p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══════════════════════════════════ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="faq-layout">
+
+      <div class="faq-header" data-reveal>
+        <span class="section-tag">أسئلة شائعة</span>
+        <h2 class="section-h2">كل ما تريد<br>معرفته.</h2>
+      </div>
+
+      <div class="faq-list" data-reveal="delay1">
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>كيف تعملون؟</span>
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <div class="faq-a-inner">نبدأ بجلسة اكتشاف شاملة لفهم عملك وأهدافك، ثم نبني نظام نمو مخصص يشمل الاستراتيجية والمحتوى والإعلانات والأتمتة. نعمل كامتداد لفريقك الداخلي لا كوكالة خارجية.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>هل تعملون مع الشركات الناشئة؟</span>
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <div class="faq-a-inner">نعم، نعمل مع الشركات في مراحل مختلفة. للشركات الناشئة لدينا حزمة مخصصة تركز على بناء الأساس الصحيح من اليوم الأول دون هدر في الميزانية.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>هل توفرون إدارة CRM؟</span>
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <div class="faq-a-inner">نعم، إعداد CRM وأتمتة المتابعة جزء أساسي من نظامنا. نختار الأداة المناسبة لحجم عملك ونقوم بتهيئتها والتدريب عليها بالكامل.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>ما مدة التعاقد؟</span>
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <div class="faq-a-inner">نعمل بعقود تبدأ من 3 أشهر لبناء النظام وإطلاقه، وتمتد لعقود سنوية للشركاء الراغبين في نمو مستمر وشراكة طويلة الأمد.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER CTA ═════════════════════════════ -->
+<section class="footer-cta" id="contact">
+  <div class="container">
+    <div class="footer-cta-inner" data-reveal>
+      <span class="section-tag">ابدأ الآن</span>
+      <h2 class="section-h2 text-offwhite">عملك يحتاج<br>أساسًا أقوى.</h2>
+      <span class="text-beige-muted">احجز مكالمة استراتيجية مجانية لمدة 30 دقيقة.</span>
+      <a href="#" onclick="openCal(event)" class="btn btn-primary btn-lg">احجز الآن</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:14px">أثاثي <span>Media</span></div>
+        <p>نبني أنظمة النمو لشركات الأثاث والديكور.</p>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#system">النظام</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#results">النتائج</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 أثاثي Media. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ IMAGE LIGHTBOX ════════════════════════ -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightbox-close" aria-label="إغلاق">&times;</button>
+  <img alt="" id="lightbox-img">
+</div>
+
+<script src="asasi.js"></script>
+<script>
+  function openCal(e) {
+    if (e) e.preventDefault();
+    if (window.Calendly) {
+      Calendly.initPopupWidget({ url: 'https://calendly.com/elbashibrahem/30-min-aduit' });
+    } else {
+      window.open('https://calendly.com/elbashibrahem/30-min-aduit', '_blank');
+    }
+    return false;
+  }
+</script>
+</body>
+</html>
